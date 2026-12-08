@@ -1,5 +1,8 @@
 # Assessing Traffic Accident Analytics for Road Safety Improvement Among Road Users and City Authorities
 
+**🔗 Live dashboard:** https://traffic-accident-analytics.streamlit.app/
+No installation needed.
+
 An end-to-end analytics project on 12 years of French road accident data (2005-2016): temporal forecasting, spatial analysis, accident severity classification, and an interactive Streamlit dashboard that turns the findings into actionable insights for city authorities and commuters.
 
 *Final Year Project, BSc (Hons) Computer Science (Data Analytics), Asia Pacific University (APU), 2026.*
@@ -32,6 +35,8 @@ An end-to-end analytics project on 12 years of French road accident data (2005-2
 | `characteristics.csv` | 16 | 839,986 |
 | `places.csv` | 18 | 839,986 |
 | `users.csv` | 12 | 1,048,576 |
+
+master.csv, master_cleaned.csv and master_transformed.csv are not included because of GitHub's size limit. The notebooks generate them. A compressed version, master_transformed.parquet, is included in the Data folder.
 
 **Preprocessing**
 - No duplicate records found.
@@ -149,15 +154,16 @@ Built with **Streamlit**, the dashboard covers all three analysis tracks:
 │   ├── 6.TemporalAnalysis.ipynb
 │   ├── 7.SpatialAnalysis.ipynb
 │   └── 8.SeverityClassification.ipynb
+│   └── 9.ExportParquet.ipynb
 ├── TemporalOutputs/
 ├── SpatialOutputs/
 ├── SeverityClassificationOutputs/
-└── Requirement.txt
+└── requirements.txt
 ```
 
 ## How to run
 
-**Requirements:** Python 3.12.0. The data is included in the repository.
+**Requirements:** Python 3.12. Some large data files are not included (see the Data section).
 
 ```bash
 git clone https://github.com/abdallahyahia607/traffic-accident-analytics.git
@@ -166,15 +172,17 @@ cd traffic-accident-analytics
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 
-pip install -r Requirement.txt
+pip install -r requirements.txt
 ```
 
-**Reproduce the analysis:** run the notebooks in `Notebooks/` in numerical order (1 to 8).
+**Reproduce the analysis:** run the notebooks in `Notebooks/` in numerical order (1 to 9). This is not needed to view the live dashboard.
 
-**Launch the dashboard:**
+**Launch the dashboard locally:**
 
 ```bash
-streamlit run Dashboard/app.py
+cd Dashboard
+streamlit run app.py
+```
 ```
 
 ## Author
