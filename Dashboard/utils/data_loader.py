@@ -12,7 +12,7 @@ from pathlib import Path
 # Streamlit is run from inside /dashboard, so we go one level up
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
-DATA_PATH = BASE_DIR / "Data" / "master_transformed.csv"
+DATA_PATH = BASE_DIR / "Data" / "master_transformed.parquet"
 O3_DIR = BASE_DIR / "SeverityClassificationOutputs"
 SPATIAL_DIR = BASE_DIR / "SpatialOutputs"
 TEMPORAL_DIR = BASE_DIR / "TemporalOutputs"
@@ -22,9 +22,9 @@ TEMPORAL_DIR = BASE_DIR / "TemporalOutputs"
 def load_master_data():
     """Loads the main cleaned/transformed dataset - cached so it only reads once."""
     try:
-        return pd.read_csv(DATA_PATH)
+        return pd.read_parquet(DATA_PATH)
     except FileNotFoundError:
-        st.error(f"Could not find master_transformed.csv at {DATA_PATH}")
+        st.error(f"Could not find master_transformed.parquet at {DATA_PATH}")
         return None
 
 
