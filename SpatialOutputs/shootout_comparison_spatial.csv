@@ -1,0 +1,4 @@
+Model,RMSE,MAE,MAPE (%),Rank
+GW-RF,111.35,55.39,11.71,1
+Standard RF (Baseline),109.44,55.1,12.07,2
+Moran's I-Informed XGBoost,105.83,57.04,12.24,3

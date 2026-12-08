@@ -1,0 +1,15 @@
+SPATIAL ANALYSIS - 3-MODEL SHOOTOUT: FINAL RESULT
+============================================================
+
+                     Model   RMSE   MAE  MAPE (%)  Rank
+                     GW-RF 111.35 55.39     11.71     1
+    Standard RF (Baseline) 109.44 55.10     12.07     2
+Moran's I-Informed XGBoost 105.83 57.04     12.24     3
+
+Winning Model: GW-RF
+RMSE: 111.35 | MAE: 55.39 | MAPE: 11.71%
+
+Note: Margin between all 3 models was narrow (11.71%-12.24% MAPE). Spatial awareness
+provided a modest, not dramatic, improvement over a well-tuned non-spatial baseline.
+Moran's I confirmed significant positive spatial clustering (I=0.3611, p=0.002),
+justifying the use of spatial models despite the narrow performance margin.

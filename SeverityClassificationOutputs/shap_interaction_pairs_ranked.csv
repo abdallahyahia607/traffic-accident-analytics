@@ -1,0 +1,106 @@
+feature_1,feature_2,interaction_strength
+location_type_Inside Urban Area,road_type_Communal Way,0.029087223
+location_type_Inside Urban Area,traffic_flow_Two-Way,0.025355235
+collision_type_Side-On,persons_involved,0.01827731
+location_type_Inside Urban Area,road_type_Departmental Road,0.014468538
+persons_involved,has_pedestrian_No,0.014049854
+location_type_Inside Urban Area,crash_hour,0.012158511
+persons_involved,crash_hour,0.01205798
+road_type_Communal Way,traffic_flow_Two-Way,0.011630151
+has_pedestrian_No,crash_hour,0.010766685
+location_type_Inside Urban Area,lighting_Night - No Street Lights,0.010359966
+persons_involved,collision_type_Head-On,0.010036699
+traffic_flow_Two-Way,road_type_Departmental Road,0.0097548105
+location_type_Inside Urban Area,persons_involved,0.009704735
+collision_type_Other Collision,has_pedestrian_No,0.009386008
+location_type_Inside Urban Area,collision_type_Other Collision,0.009235881
+collision_type_Side-On,crash_hour,0.009136894
+collision_type_Other Collision,persons_involved,0.008928631
+road_type_Communal Way,location_type_Outside Urban Area,0.00870801
+road_type_Communal Way,traffic_flow_One-Way,0.008408806
+road_type_Communal Way,crash_hour,0.008305473
+location_type_Inside Urban Area,has_pedestrian_No,0.00790923
+location_type_Inside Urban Area,accident_location_On Verge,0.0079031335
+traffic_flow_Two-Way,location_type_Outside Urban Area,0.00784766
+road_type_Communal Way,persons_involved,0.0077034496
+traffic_flow_Two-Way,has_pedestrian_No,0.007568008
+collision_type_Side-On,has_pedestrian_No,0.0074886763
+location_type_Inside Urban Area,collision_type_Side-On,0.007202203
+traffic_flow_Two-Way,crash_hour,0.00713376
+road_type_Communal Way,collision_type_Head-On,0.0070734043
+collision_type_Rear-End,persons_involved,0.0070438785
+road_type_Departmental Road,crash_hour,0.006819104
+collision_type_Other Collision,crash_hour,0.006493971
+crash_hour,lighting_Night - No Street Lights,0.006420356
+collision_type_Other Collision,collision_type_Head-On,0.0060750074
+road_type_Communal Way,has_pedestrian_No,0.0059895185
+location_type_Inside Urban Area,collision_type_Head-On,0.0059841597
+collision_type_Other Collision,accident_location_On Verge,0.005901391
+road_type_Departmental Road,has_pedestrian_No,0.0058983746
+road_type_Departmental Road,persons_involved,0.005812796
+has_pedestrian_No,lighting_Night - No Street Lights,0.005774791
+road_type_Communal Way,road_type_Departmental Road,0.0055552823
+traffic_flow_One-Way,crash_hour,0.0054863174
+road_type_Communal Way,collision_type_Side-On,0.005361731
+traffic_flow_Two-Way,persons_involved,0.005044694
+road_type_Communal Way,collision_type_Other Collision,0.0049568475
+crash_hour,collision_type_Head-On,0.0049432144
+location_type_Inside Urban Area,collision_type_Rear-End,0.004897133
+road_type_Departmental Road,collision_type_Other Collision,0.0047867494
+collision_type_Side-On,collision_type_Rear-End,0.0046407986
+traffic_flow_Two-Way,collision_type_Rear-End,0.004573966
+traffic_flow_Two-Way,collision_type_Side-On,0.004355527
+traffic_flow_One-Way,persons_involved,0.00432077
+traffic_flow_Two-Way,traffic_flow_One-Way,0.0042634923
+has_pedestrian_No,accident_location_On Verge,0.004253779
+collision_type_Rear-End,crash_hour,0.0041660895
+road_type_Communal Way,collision_type_Rear-End,0.004037605
+traffic_flow_Two-Way,collision_type_Head-On,0.0039028542
+road_type_Departmental Road,traffic_flow_One-Way,0.0039010833
+traffic_flow_Two-Way,collision_type_Other Collision,0.0038975496
+road_type_Departmental Road,collision_type_Side-On,0.0037627758
+crash_hour,accident_location_On Verge,0.0036123407
+road_type_Departmental Road,collision_type_Head-On,0.003478462
+location_type_Inside Urban Area,traffic_flow_One-Way,0.0034689968
+road_type_Departmental Road,location_type_Outside Urban Area,0.0034397095
+traffic_flow_One-Way,has_pedestrian_No,0.0034283134
+persons_involved,accident_location_On Verge,0.0034059074
+location_type_Outside Urban Area,crash_hour,0.0033275986
+persons_involved,lighting_Night - No Street Lights,0.003192183
+collision_type_Other Collision,collision_type_Side-On,0.0031597728
+road_type_Communal Way,lighting_Night - No Street Lights,0.0031137017
+traffic_flow_One-Way,collision_type_Side-On,0.0030774507
+traffic_flow_Two-Way,lighting_Night - No Street Lights,0.003075349
+collision_type_Side-On,accident_location_On Verge,0.0029230043
+road_type_Communal Way,accident_location_On Verge,0.0028941713
+collision_type_Side-On,collision_type_Head-On,0.0028370959
+collision_type_Other Collision,collision_type_Rear-End,0.0028104808
+traffic_flow_One-Way,collision_type_Rear-End,0.0028057978
+collision_type_Other Collision,location_type_Outside Urban Area,0.0027276059
+road_type_Departmental Road,accident_location_On Verge,0.0026849527
+traffic_flow_Two-Way,accident_location_On Verge,0.0026752753
+location_type_Outside Urban Area,lighting_Night - No Street Lights,0.0026450937
+road_type_Departmental Road,lighting_Night - No Street Lights,0.0024929706
+has_pedestrian_No,collision_type_Head-On,0.002434156
+collision_type_Head-On,accident_location_On Verge,0.002425436
+road_type_Departmental Road,collision_type_Rear-End,0.0023933651
+location_type_Outside Urban Area,accident_location_On Verge,0.002354836
+location_type_Outside Urban Area,persons_involved,0.0022813424
+location_type_Outside Urban Area,has_pedestrian_No,0.0021711586
+location_type_Outside Urban Area,collision_type_Side-On,0.0021537424
+collision_type_Rear-End,has_pedestrian_No,0.0020676856
+collision_type_Other Collision,lighting_Night - No Street Lights,0.0019898165
+lighting_Night - No Street Lights,accident_location_On Verge,0.0018134677
+collision_type_Other Collision,traffic_flow_One-Way,0.0017531302
+collision_type_Side-On,lighting_Night - No Street Lights,0.001668771
+collision_type_Head-On,lighting_Night - No Street Lights,0.0016603103
+location_type_Outside Urban Area,collision_type_Head-On,0.0013667573
+location_type_Outside Urban Area,collision_type_Rear-End,0.0013480536
+location_type_Outside Urban Area,traffic_flow_One-Way,0.0012899622
+traffic_flow_One-Way,collision_type_Head-On,0.0012873339
+traffic_flow_One-Way,lighting_Night - No Street Lights,0.0012787986
+traffic_flow_One-Way,accident_location_On Verge,0.0012661016
+collision_type_Rear-End,lighting_Night - No Street Lights,0.0012500276
+collision_type_Rear-End,accident_location_On Verge,0.00085801113
+collision_type_Rear-End,collision_type_Head-On,0.0007360465
+location_type_Inside Urban Area,location_type_Outside Urban Area,0.0

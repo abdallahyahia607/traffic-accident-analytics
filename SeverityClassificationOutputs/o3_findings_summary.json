@@ -1,0 +1,28 @@
+{
+  "Model Performance": {
+    "Overall Accuracy": "56.11%",
+    "Macro F1-Score": "0.4512",
+    "Best Performing Class": "Minor Injury (F1: 0.741)",
+    "Weakest Performing Class": "Serious Injury (F1: 0.343) - behaves as a severity continuum, not a distinct category"
+  },
+  "Top 5 Individual Factors (Overall)": [
+    "location_type_Inside Urban Area",
+    "road_type_Communal Way",
+    "traffic_flow_Two-Way",
+    "road_type_Departmental Road",
+    "collision_type_Other Collision"
+  ],
+  "Top 5 Factor Interactions (Data-Driven)": [
+    "location_type_Inside Urban Area x road_type_Communal Way",
+    "location_type_Inside Urban Area x traffic_flow_Two-Way",
+    "collision_type_Side-On x persons_involved",
+    "location_type_Inside Urban Area x road_type_Departmental Road",
+    "persons_involved x has_pedestrian_No"
+  ],
+  "Key Class-Specific Findings": {
+    "Fatal": "Driven primarily by pedestrian involvement and rural/highway location; head-on collisions strongly elevate risk",
+    "Minor Injury": "Driven by urban, local-road (Communal Way) context; rear-end and one-way-flow collisions lean minor",
+    "Serious Injury": "No dominant driver; side-on collisions and departmental roads show mild elevation; functions as middle ground between Minor and Fatal"
+  },
+  "Literature Comparison": "Individual factor findings align with prior literature; combined-factor/interaction findings do NOT strongly replicate literature-reported pairs, suggesting interaction effects may be more country/context-specific than main effects"
+}

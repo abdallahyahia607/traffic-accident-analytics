@@ -1,0 +1,101 @@
+feature,mean_abs_shap
+location_type_Inside Urban Area,0.22154793
+road_type_Communal Way,0.12882103
+traffic_flow_Two-Way,0.07576085
+road_type_Departmental Road,0.07333524
+collision_type_Other Collision,0.06420035
+location_type_Outside Urban Area,0.06111477
+traffic_flow_One-Way,0.052866418
+collision_type_Side-On,0.051146224
+collision_type_Rear-End,0.047863737
+persons_involved,0.046314284
+has_pedestrian_No,0.04595143
+crash_hour,0.04380866
+collision_type_Head-On,0.04176549
+lighting_Night - No Street Lights,0.034323
+accident_location_On Verge,0.028474458
+intersection_type_No Intersection,0.028340915
+road_profile_Flat,0.027906708
+road_alignment_Unknown/Not Recorded,0.026807508
+accident_location_On Main Road,0.025429243
+lighting_Broad Daylight,0.024484832
+collision_type_Chain Crash,0.023426171
+weather_Light Rain,0.02153031
+road_type_Highway,0.020436987
+road_alignment_Straight,0.018265797
+weekend_Weekday,0.016518058
+time_of_day_Night,0.015742267
+season_Summer,0.0144580705
+road_type_National Road,0.012881989
+road_surface_Dry,0.012345286
+collision_type_No Collision,0.011145629
+road_alignment_Right Bend,0.011052404
+road_profile_Unknown/Not Recorded,0.010922428
+has_pedestrian_Yes,0.010205989
+traffic_flow_Dual Carriageway,0.009831417
+season_Winter,0.009602168
+intersection_type_X-Junction,0.009451123
+road_surface_Wet,0.007822978
+weather_Clear,0.006320816
+intersection_type_Complex Junction,0.006080036
+road_alignment_Left Bend,0.0058545405
+intersection_type_Other Intersection,0.0058077974
+lighting_Night - Street Lights On,0.005800853
+traffic_flow_Unknown/Not Recorded,0.005788612
+intersection_type_T-Junction,0.0057569975
+collision_type_Multi-Directional Crash,0.00521791
+road_surface_Unknown/Not Recorded,0.0051472224
+road_type_Other Road Type,0.0050921813
+intersection_type_Roundabout,0.005081485
+weather_Glare,0.0050106677
+accident_location_On Sidewalk,0.0047686487
+road_profile_Slope,0.004658594
+season_Spring,0.0043183714
+weekend_Weekend,0.0039367275
+time_of_day_Morning,0.0038041729
+weather_Overcast/Cloudy,0.0034687622
+day_of_week_Sunday,0.0033904149
+time_of_day_Evening,0.0033270328
+intersection_type_Level Crossing,0.002950512
+day_of_week_Friday,0.0028890884
+day_of_week_Tuesday,0.0027514037
+accident_location_Unknown/Not Recorded,0.002717181
+time_of_day_Afternoon,0.0025775111
+season_Autumn,0.0024211647
+road_profile_Valley Bottom,0.0023697726
+road_type_Parking Area,0.0023202086
+day_of_week_Wednesday,0.0022865217
+day_of_week_Monday,0.0022223587
+road_surface_Other Surface Condition,0.0019927083
+intersection_type_Y-Junction,0.0019541269
+intersection_type_Public Square/Plaza,0.0019434409
+day_of_week_Saturday,0.0018860004
+day_of_week_Thursday,0.0018193211
+accident_location_On Cycle Path,0.0018014932
+lighting_Dusk/Dawn,0.001750629
+road_profile_Hilltop,0.0016764803
+weather_Heavy Rain,0.0013937879
+weather_Fog/Smoke,0.0013876772
+road_alignment_S-Bend,0.0012092445
+road_surface_Icy/Black Ice,0.0010325057
+lighting_Night - Street Lights Off,0.0010245494
+weather_Strong Wind/Storm,0.0009668834
+traffic_flow_Variable Lane,0.00082440616
+road_surface_Slippery - Oil/Substances,0.0006527607
+road_surface_Snow Covered,0.0006167571
+weather_Snow/Hail,0.0005972586
+road_surface_Missing,0.00050617324
+weather_Other,0.00047433944
+accident_location_On Shoulder,0.00039688463
+road_surface_Muddy,0.00023959944
+accident_location_Missing,0.00018714272
+road_type_Private Road,0.00018162145
+road_alignment_Missing,0.00011731441
+road_surface_Flooded,0.0001076244
+road_surface_Puddles,9.844036e-05
+traffic_flow_Missing,8.9799e-05
+road_profile_Missing,6.765247e-05
+intersection_type_Unknown/Not Recorded,5.3058535e-05
+weather_Missing,3.648577e-05
+road_type_Missing,0.0
+collision_type_Missing,0.0

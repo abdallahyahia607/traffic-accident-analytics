@@ -1,0 +1,4 @@
+hops: 1
+alpha: 0.3
+n_estimators: 200
+min_samples_leaf: 3
